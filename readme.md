@@ -56,3 +56,5 @@
     - Step 9: Build Interactive Dashboard
 
     - Serve insights via a Flask-React dashboard.
+#### Task 2
+#### Task 3
